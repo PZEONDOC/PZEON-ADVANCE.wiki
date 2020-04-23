@@ -1,4 +1,3 @@
-# PZEON ADVANCE
 This project was generated with Angular CLI version 8.2.2. Node Version: 12.13.1 Angular Version: 8.2.2
 
 ## Development server
